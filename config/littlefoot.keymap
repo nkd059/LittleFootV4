@@ -59,11 +59,11 @@
 
         Prodrafts {
             bindings = <
-&Prodrafts_Lasso_backspace  &kp E          &kp R         &trans  &trans  &to 2   &trans  &trans  &trans             &to 2
-&kp LG(Z)                   &kp LG(LS(Z))  &kp G         &trans  &trans  &trans  &trans  &trans  &trans             &trans
-&kp N5                      &kp NUMBER_6   &kp N7        &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_UP    &kp C_BRI_INC
-&kp NUMBER_2                &kp NUMBER_3   &kp NUMBER_4  &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_DOWN  &kp C_BRIGHTNESS_DEC
-&kp NUMBER_1                &kp LG(TAB)    &to 2         &trans
+&Prodrafts_Lasso_backspace  &kp E          &kp R             &trans         &kp LG(N)   &to 2          &trans         &kp W          &kp L                       &kp H
+&kp LG(Z)                   &kp LG(LS(Z))  &kp G             &trans         &trans      &trans         &trans         &trans         &Prodrafts_Lasso_backspace  &kp F
+&kp N5                      &kp NUMBER_6   &kp N7            &kp LG(LS(F))  &kp LG(N0)  &trans         &trans         &kp X          &kp O                       &kp R
+&kp NUMBER_2                &kp NUMBER_3   &kp NUMBER_4      &kp LG(N0)     &trans      &kp LG(MINUS)  &kp LG(EQUAL)  &kp LG(LS(Z))  &kp LG(Z)                   &kp SLASH
+&kp NUMBER_1                &kp LG(TAB)    &kp LG(NUMBER_1)  &kp LG(LS(F))
             >;
         };
 
